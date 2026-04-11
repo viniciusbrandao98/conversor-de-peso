@@ -25,4 +25,13 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
+    gap: 10px;
+}
+
+.container-entrada {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 700;
 }
