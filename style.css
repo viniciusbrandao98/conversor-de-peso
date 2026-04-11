@@ -35,3 +35,18 @@ body {
     font-size: 18px;
     font-weight: 700;
 }
+
+.libras {
+    padding: 5px;
+    width: 80%;
+    background-color: aliceblue;
+    border-radius: 5px;
+    border: none;
+    font-size: 18px;
+    color: green;
+    outline: none;
+}
+
+.erro {
+    color: red;
+}
