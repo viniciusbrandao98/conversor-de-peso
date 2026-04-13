@@ -1,10 +1,12 @@
 const pounds = document.getElementById("libras");
 const span = document.getElementById("span");
 
+
 function resultado() {
     const valorPounds = pounds.value;
-    span.innerText = valorPounds;
-    
+     const conversaodePeso = (valorPounds * 0.4536);
+     span.innerText = conversaodePeso;
+     span.style.color = "black";
 };
 
 pounds.addEventListener('input', () => {
