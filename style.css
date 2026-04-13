@@ -47,6 +47,16 @@ body {
     outline: none;
 }
 
+.peso-kg {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+#span {
+   white-space: nowrap;
+}
+
 .erro {
     color: red;
 }
