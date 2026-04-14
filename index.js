@@ -17,12 +17,8 @@ function resultado() {
         span.innerText = "";
         setTimeout(() => {
             erro.innerText = "";
-        }, 4000);
-    } else {
-        const conversaodePeso = (valorPounds * 0.4536);
-        span.innerText = conversaodePeso.toFixed(2);
-        span.style.color = "black";
-    }
+        }, 5000);
+    } 
 };
 
 pounds.addEventListener('input', () => {
